@@ -56,3 +56,17 @@ Some repositories are private to respect organizational and project confidential
 **Explore my [portfolio](https://mramadan-one.vercel.app/) or connect with me on [LinkedIn](https://www.linkedin.com/in/mohammedramadanm/).**
 
 </div>
+
+
+## Project gallery
+
+| Condy | AegisVox |
+| :---: | :---: |
+| [![Condy concept cover](https://mramadan-one.vercel.app/condy-cover.png)](https://mramadan-one.vercel.app/) | [![AegisVox concept cover](https://mramadan-one.vercel.app/aegisvox-cover.png)](https://github.com/mohammedramadansallam/AegisVox-3Layer) |
+| Facility operations · Concept art | Secure voice communication · Concept art |
+
+**MeetingMind — sample dashboard**
+
+[![MeetingMind public sample dashboard](https://mramadan-one.vercel.app/meetingmind-ui.webp)](https://mramadan-one.vercel.app/#meetingmind)
+
+[Explore the complete public portfolio](https://mramadan-one.vercel.app/) — all images are from the existing public showcase. Private source code remains confidential.
